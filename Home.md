@@ -27,8 +27,8 @@ Xposed是一个针对Android平台的动态劫持项目，通过替换/system/bi
 
 ###**开始**
 
-* [**如何编译Xposed Framework**](how-to-build-xposed-framework.md)
+* [**如何编译Xposed Framework**](how-to-build-xposed-framework)
 
-* [**如何安装Xposed Framework**](how-to-install-xposed-framework.md)
+* [**如何安装Xposed Framework**](how-to-install-xposed-framework)
 
 
