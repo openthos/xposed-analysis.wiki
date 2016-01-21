@@ -44,9 +44,11 @@ git clone或者直接下载zip包都可。
 
 ### **编译环境搭建**
 
-* **安卓AOSP源码编译环境**
-由于Xposed Framework是放置到安卓源码中编译的，所以安卓源码的编译环境必不可少。  
-	* **安装JDK**
+* **安卓AOSP源码编译环境**  
+
+    由于Xposed Framework是放置到安卓源码中编译的，所以安卓源码的编译环境必不可少。
+	
+   * **安装JDK**  
 
 	```
 	sudo apt-get update
@@ -55,7 +57,7 @@ git clone或者直接下载zip包都可。
 	sudo update-alternatives --config javac
 	```
 
-	* **安装必要的工具包**
+	* **安装必要的工具包**  
 
 	```
 	sudo apt-get install git-core gnupg flex bison gperf build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev ccache libgl1-mesa-dev libxml2-utils xsltproc unzip
@@ -63,8 +65,9 @@ git clone或者直接下载zip包都可。
 	sudo pip install prettytable Mako pyaml dateutils --upgrade
 	```
 
-* **安卓x86源码编译环境**
-x86源码除了上面AOSP源码编译环境外，还需安装下面的工具，若您不在安卓x86上编译Xposed Framework，可忽略此节。
+* **安卓x86源码编译环境**  
+
+   x86源码除了上面AOSP源码编译环境外，还需安装下面的工具，若您不在安卓x86上编译Xposed Framework，可忽略此节。
 
 	* **安装必要的工具包**
 
@@ -81,7 +84,7 @@ x86源码除了上面AOSP源码编译环境外，还需安装下面的工具，�
 	perl -MCPAN -e 'install Module::Install'
 	```
 
-* **创建输出目录**
+* **创建输出目录**  
 
 假设这里我创建的输出目录位于```/home/username/```下。  
 ```
@@ -91,15 +94,15 @@ cd XposedOut
 mkdir java
 ```
 
-* **复制XposedBridge.jar**
+* **复制XposedBridge.jar**  
 
 将前面下载好的XposedBridge.jar复制到刚刚创建的java目录下。
 
-### **在AOSP源码的基础上编译Xposed Framework**
+### **在AOSP源码的基础上编译Xposed Framework**  
 
 这里假设：AOSP所在目录为```/home/username/aosp5.1.1/```；XposedTools所在目录为```/home/username/XposedTools/```。  
 
-* **准备Xposed Framework源码**
+* **准备Xposed Framework源码**  
 
 在```/home/username/XposedTools/README.md```中有提及如何将Xposed Framework的源码整合进安卓源码中，这里我们采用其中比较简单的一种：  
 ```
@@ -111,9 +114,10 @@ cd /home/username/aosp5.1.1/
 repo sync --force-sync
 ```
 
-由于我们使用的是5.1.1版本的安卓源码，而5.1.1版本对应的api版本是22，故我们这里使用的是xposed_sdk22.xml这个。
+由于我们使用的是5.1.1版本的安卓源码，而5.1.1版本对应的api版本是22，故我们这里使用的是xposed_sdk22.xml这个。  
 
-* **配置build.conf**
+* **配置build.conf**  
+
 修改（若不存在则创建之）```/home/username/XposedTools/```目录下的build.conf文件，修改后的内容如下：
 
 ```
@@ -125,22 +129,22 @@ version = 65 (test)
 22 = /home/username/aosp5.1.1/
 [BusyBox]
 ```
-若要了解此文件的说明，请参考```/home/username/XposedTools/README.md```中的相关部分。
+若要了解此文件的说明，请参考```/home/username/XposedTools/README.md```中的相关部分。  
 
-* **编译**
+* **编译**  
 
 ```
 cd /home/username/XposedTools/
 ./build.pl -t arm:22
 ```
 
-有关build.pl的参数，请参考```/home/username/XposedTools/README.md```中的相关部分。
+有关build.pl的参数，请参考```/home/username/XposedTools/README.md```中的相关部分。  
 
 
 
-### **在x86源码的基础上编译Xposed Framework**
+### **在x86源码的基础上编译Xposed Framework**  
 
-（有待补充）
+（有待补充）  
 
 
 
