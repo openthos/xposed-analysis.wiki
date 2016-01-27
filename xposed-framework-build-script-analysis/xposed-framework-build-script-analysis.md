@@ -47,9 +47,9 @@ build.conf文件是一个INI格式的文件。我们知道INI文件是由Section
 
 增加注释的两个脚本文件请参考如下链接：
 
-* **[build.pl](xposed-framework-build-script-analysis/build.pl)**
+* **[[build.pl]]**
 
-* **[xposed.pm](xposed-framework-build-script-analysis/xposed.pm)**
+* **[[xposed.pm]]**
 
 ## **编译过程分析**
 
