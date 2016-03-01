@@ -33,3 +33,5 @@ Xposed是一个针对Android平台的动态劫持项目，通过替换/system/bi
 
 * [**Xposed Framework编译脚本分析**](xposed-framework-build-script-analysis/xposed-framework-build-script-analysis)
 
+* [**Xposed Framework源码分析**](xposed-framework-analysis/xposed-framework-analysis)
+
