@@ -17,11 +17,11 @@ app_process_xposed是对安卓源码下的```frameworks/base/cmds/app_process```
 
 增加注释的文件请参考如下链接：
 
-* **[app_main2.cpp](xposed-framework-analysis/app_main2.cpp)**
+* **[[app_main2.cpp]]**
 
-* **[libxposed_art.cpp](xposed-framework-analysis/libxposed_art.cpp)**
+* **[[libxposed_art.cpp]]**
 
-* **[xposed.cpp](xposed-framework-analysis/xposed.cpp)**
+* **[[xposed.cpp]]**
 
 下面我们就从```app_main2.cpp```开始（由于这里我们用的是安卓5.1.1,所以是```app_main2.cpp```，若是低于5.1.1的版本，使用的是```app_main.cpp```）。
 
